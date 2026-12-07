@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariyan Optic & Watch | Retail & Wholesale Eyewear & Timepieces in Dhaka</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#070D1F',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle animations and glass effects */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #6366f1;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-400 selection:text-navy-950 overflow-x-hidden">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-indigo-900 via-purple-900 to-navy-950 text-white text-xs sm:text-sm py-2 px-4 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-400 text-navy-950 uppercase tracking-wider">Retail & Wholesale</span>
+                <span class="text-slate-200 truncate">Nationwide Wholesale Supply & Retail Showroom at Norda, Gulshan-2, Dhaka</span>
+            </div>
+            <div class="flex items-center gap-4 ml-auto">
+                <a href="tel:01406653144" class="inline-flex items-center gap-1.5 font-semibold text-amber-300 hover:text-amber-200 transition">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                    <span>01406653144</span>
+                </a>
+                <span class="hidden md:inline text-white/30">|</span>
+                <a href="https://wa.me/8801406653144" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center gap-1.5 text-emerald-300 hover:text-emerald-200 font-medium transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                    <span>WhatsApp Direct</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 glass-card border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-indigo-600 via-purple-600 to-amber-500 p-0.5 shadow-md group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-navy-950 rounded-[14px] flex items-center justify-center text-amber-400">
+                            <i data-lucide="glasses" class="w-6 h-6"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-extrabold tracking-tight bg-gradient-to-r from-navy-950 via-indigo-800 to-purple-800 bg-clip-text text-transparent">
+                            Ariyan Optic & Watch
+                        </span>
+                        <span class="block text-[11px] font-semibold uppercase tracking-widest text-amber-600">
+                            Retail & Wholesale Trading
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#home" class="hover:text-indigo-600 transition">Home</a>
+                    <a href="#catalog" class="hover:text-indigo-600 transition">Collections</a>
+                    <a href="#advantages" class="hover:text-indigo-600 transition">Retail & Wholesale</a>
+                    <a href="#wholesale-quote" class="hover:text-indigo-600 transition">Bulk Quote</a>
+                    <a href="#location" class="hover:text-indigo-600 transition">Location & Contact</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Inquiry/Order Cart Trigger -->
+                    <button onclick="toggleCartDrawer()" aria-label="Open Order Cart" class="relative p-2.5 sm:px-4 sm:py-2.5 rounded-2xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold text-sm flex items-center gap-2 transition border border-indigo-200/70">
+                        <i data-lucide="shopping-bag" class="w-5 h-5 text-indigo-600"></i>
+                        <span class="hidden sm:inline">Order List</span>
+                        <span id="cart-badge" class="inline-flex items-center justify-center w-5 h-5 text-xs font-bold text-white bg-gradient-to-r from-amber-500 to-orange-600 rounded-full shadow">0</span>
+                    </button>
+
+                    <!-- Direct Call Button -->
+                    <a href="tel:01406653144" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-semibold text-sm shadow-md shadow-indigo-500/20 transition">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        <span>Call Now</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-slate-100 text-slate-800 hover:bg-slate-200 transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">Home</a>
+            <a href="#catalog" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">Collections & Pricing</a>
+            <a href="#advantages" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">Retail & Wholesale Services</a>
+            <a href="#wholesale-quote" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">Wholesale Bulk Quote</a>
+            <a href="#location" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">Location & Contact</a>
+            <div class="pt-2 flex gap-2">
+                <a href="tel:01406653144" class="flex-1 text-center py-2.5 rounded-xl bg-indigo-600 text-white font-semibold text-sm">Call: 01406653144</a>
+                <a href="https://wa.me/8801406653144" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 rounded-xl bg-emerald-600 text-white font-semibold text-sm">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-navy-950 via-indigo-950 to-purple-950 text-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Colorful Glowing Background Orbs -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-indigo-500/30 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 right-0 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Gulshan-2, Dhaka's Trusted Optical & Watch Hub</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Crystal Clear Vision & <span class="font-serif italic bg-gradient-to-r from-amber-300 via-yellow-400 to-orange-400 bg-clip-text text-transparent">Timeless Precision</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to <strong class="text-white">Ariyan Optic & Watch</strong> — your premier destination for <span class="text-amber-300 font-semibold">Retail & Wholesale Trading</span> of stylish optical frames, UV-protected sunglasses, and classic to luxury wristwatches at North Baridhara, Gulshan-2.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#catalog" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-amber-500 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-navy-950 font-extrabold text-base shadow-lg shadow-amber-500/30 flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5">
+                            <span>Explore Live Catalog</span>
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#wholesale-quote" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-base backdrop-blur-md flex items-center justify-center gap-2 transition">
+                            <i data-lucide="boxes" class="w-5 h-5 text-emerald-400"></i>
+                            <span>Wholesale Bulk Inquiry</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Highlights -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-white/15">
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-amber-400">100%</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Quality Assured Frames & Watches</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-emerald-400">Wholesale</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Direct Importer & Bulk Dealer Rates</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-sky-400">Same-Day</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Prescription Lens Fitting & Repair</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual Showcase Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Decorative Floating Badges -->
+                        <div class="animate-float bg-gradient-to-br from-indigo-600/90 via-purple-700/90 to-navy-900/95 p-6 sm:p-8 rounded-3xl border border-white/20 shadow-2xl">
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-xs font-bold">
+                                    OPEN FOR RETAIL & B2B
+                                </span>
+                                <span class="text-xs text-slate-300 font-medium">Dhaka-1212</span>
+                            </div>
+
+                            <!-- Custom Artistic SVG Showcase of Eyewear & Watch -->
+                            <div class="bg-navy-950/60 rounded-2xl p-6 mb-6 border border-white/10 flex flex-col items-center justify-center">
+                                <svg viewBox="0 0 320 150" class="w-full h-36 drop-shadow-lg" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Stylish Eyeglasses Illustration -->
+                                    <rect x="25" y="45" width="95" height="60" rx="18" stroke="#FBBF24" stroke-width="6" fill="rgba(99, 102, 241, 0.25)"/>
+                                    <rect x="145" y="45" width="95" height="60" rx="18" stroke="#FBBF24" stroke-width="6" fill="rgba(99, 102, 241, 0.25)"/>
+                                    <path d="M120 68 Q132.5 58 145 68" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
+                                    <path d="M12 62 L25 65" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+                                    <path d="M240 65 L253 62" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+                                    <!-- Glass Reflection -->
+                                    <path d="M42 58 L62 92" stroke="rgba(255,255,255,0.45)" stroke-width="4" stroke-linecap="round"/>
+                                    <path d="M162 58 L182 92" stroke="rgba(255,255,255,0.45)" stroke-width="4" stroke-linecap="round"/>
+
+                                    <!-- Luxury Watch Illustration on Right -->
+                                    <rect x="266" y="15" width="24" height="120" rx="6" fill="#334155" stroke="#94A3B8" stroke-width="2"/>
+                                    <circle cx="278" cy="75" r="32" fill="#0F172A" stroke="#F59E0B" stroke-width="5"/>
+                                    <circle cx="278" cy="75" r="24" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3 3"/>
+                                    <path d="M278 75 L278 58" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M278 75 L290 80" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"/>
+                                    <circle cx="278" cy="75" r="3" fill="#FFFFFF"/>
+                                </svg>
+                                <p class="text-xs text-center text-amber-200/90 font-medium mt-2">
+                                    Blue-Cut Lenses • Titanium Frames • Chronograph & Classic Watches
+                                </p>
+                            </div>
+
+                            <!-- Store Quick Contact Card -->
+                            <div class="space-y-3 text-sm">
+                                <div class="flex items-start gap-3 bg-white/5 p-3 rounded-xl">
+                                    <i data-lucide="map-pin" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                                    <span class="text-slate-200 text-xs leading-relaxed">
+                                        KA-1/1, NORDA, NORTH BARIDHARA, GULSHAN-2, DHAKA; Gulshan PS; Dhaka-1212
+                                    </span>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <a href="tel:01406653144" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-navy-950 font-bold text-xs text-center flex items-center justify-center gap-1.5 transition">
+                                        <i data-lucide="phone" class="w-4 h-4"></i>
+                                        <span>01406653144</span>
+                                    </a>
+                                    <a href="#location" class="py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs flex items-center gap-1 transition">
+                                        <i data-lucide="navigation" class="w-4 h-4 text-amber-400"></i>
+                                        <span>Directions</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Product Catalog Section -->
+    <section id="catalog" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header & Retail/Wholesale Mode Switcher -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 font-bold text-xs uppercase tracking-wider mb-3">
+                    Featured Collections
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-950 tracking-tight">
+                    Eyewear & Timepiece Catalog
+                </h2>
+                <p class="text-slate-600 mt-2 max-w-xl">
+                    Switch between <strong class="text-indigo-700">Retail (Single Piece)</strong> and <strong class="text-emerald-700">Wholesale (Bulk 12+ pcs)</strong> pricing modes to view live BDT rates.
+                </p>
+            </div>
+
+            <!-- Interactive Retail vs Wholesale Pricing Mode Toggle -->
+            <div class="bg-white p-2 rounded-2xl shadow-md border border-slate-200 inline-flex items-center self-start lg:self-auto">
+                <button id="btn-retail-mode" onclick="setPricingMode('retail')" class="px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow">
+                    <i data-lucide="user" class="w-4 h-4"></i>
+                    <span>Retail Price</span>
+                </button>
+                <button id="btn-wholesale-mode" onclick="setPricingMode('wholesale')" class="px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-2 text-slate-600 hover:text-navy-950">
+                    <i data-lucide="package-check" class="w-4 h-4 text-emerald-600"></i>
+                    <span>Wholesale (Bulk)</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Wholesale Banner Alert (Visible when Wholesale Mode is active) -->
+        <div id="wholesale-banner" class="hidden mb-8 p-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="p-2.5 bg-white/20 rounded-xl">
+                    <i data-lucide="badge-percent" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-base">Wholesale Dealer Mode Active!</h4>
+                    <p class="text-xs sm:text-sm text-emerald-50">Prices shown below are per-unit wholesale rates (Minimum 12 pcs mixed or single model). Special discounts on 50+ pcs!</p>
+                </div>
+            </div>
+            <a href="#wholesale-quote" class="px-4 py-2 rounded-xl bg-white text-emerald-800 font-bold text-xs sm:text-sm whitespace-nowrap hover:bg-emerald-50 transition">
+                Request Custom Lot Price
+            </a>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3 mb-8">
+            <button onclick="filterCategory('all')" data-cat="all" class="cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-navy-950 text-white shadow transition">
+                All Products
+            </button>
+            <button onclick="filterCategory('eyeglasses')" data-cat="eyeglasses" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 transition">
+                Eyeglasses & Frames
+            </button>
+            <button onclick="filterCategory('sunglasses')" data-cat="sunglasses" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 transition">
+                Sunglasses
+            </button>
+            <button onclick="filterCategory('luxury-watches')" data-cat="luxury-watches" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 transition">
+                Luxury & Classic Watches
+            </button>
+            <button onclick="filterCategory('smart-watches')" data-cat="smart-watches" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 transition">
+                Smart & Sport Watches
+            </button>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Products will be injected dynamically by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Retail & Wholesale Trading Advantages Section -->
+    <section id="advantages" class="py-16 sm:py-24 bg-gradient-to-b from-indigo-50/70 via-white to-amber-50/50 border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-wider mb-3">
+                    Why Choose Ariyan Optic & Watch
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-950">
+                    Complete Retail & Wholesale Solutions Under One Roof
+                </h2>
+                <p class="text-slate-600 mt-3">
+                    Whether you are a walk-in customer in Gulshan-2 looking for your next signature frame or an optical shop owner sourcing inventory across Bangladesh, we deliver unmatched value.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white flex items-center justify-center mb-5 shadow-md group-hover:scale-110 transition-transform">
+                        <i data-lucide="truck" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-navy-950 mb-2">Nationwide Wholesale</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Direct wholesale distribution to optical showrooms, watch retailers, and corporate buyers across all 64 districts of Bangladesh via courier & transport.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-navy-950 flex items-center justify-center mb-5 shadow-md group-hover:scale-110 transition-transform">
+                        <i data-lucide="eye" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-navy-950 mb-2">Precision Lens Fitting</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Blue-cut, photochromic, progressive, anti-glare, and high-index prescription lenses fitted accurately to your chosen frame.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center mb-5 shadow-md group-hover:scale-110 transition-transform">
+                        <i data-lucide="watch" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-navy-950 mb-2">Watch Care & Straps</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Original Japanese battery replacements, genuine leather & stainless steel straps, glass polishing, and movement servicing.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-rose-500 to-pink-600 text-white flex items-center justify-center mb-5 shadow-md group-hover:scale-110 transition-transform">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-navy-950 mb-2">Trusted Gulshan Hub</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Conveniently located at Norda, North Baridhara, Gulshan-2. Transparent pricing, replacement warranty, and friendly consultation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wholesale Bulk Quote & Partnership Calculator Section -->
+    <section id="wholesale-quote" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-gradient-to-br from-navy-950 via-indigo-950 to-purple-950 text-white p-6 sm:p-12 shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-amber-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="grid lg:grid-cols-12 gap-10 items-center relative z-10">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider">
+                        <i data-lucide="briefcase" class="w-3.5 h-3.5"></i> B2B & Retailer Program
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">
+                        Partner With Us for <span class="text-amber-400">Wholesale Supply</span>
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Are you running an optical store, fashion boutique, or corporate gift program? Get factory-direct wholesale prices on TR90 frames, metal eyeglasses, polarized sunglasses, and quartz/digital watches.
+                    </p>
+                    <ul class="space-y-3 text-sm text-slate-200">
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                            <span>Minimum Order Quantity (MOQ) starts from just 12 pieces</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                            <span>Extra 8% – 15% tier discount on orders above 50 & 100 pcs</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                            <span>Video call stock selection available on WhatsApp (01406653144)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Interactive Wholesale Quote Form -->
+                <div class="lg:col-span-7">
+                    <form id="wholesale-form" onsubmit="handleWholesaleSubmit(event)" class="bg-white/10 backdrop-blur-lg border border-white/15 rounded-3xl p-6 sm:p-8 space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Your Name / Shop Name *</label>
+                                <input type="text" id="ws-name" required placeholder="e.g. Rahman Optics, Bogura" class="w-full px-4 py-3 rounded-xl bg-navy-900/80 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Phone / WhatsApp Number *</label>
+                                <input type="tel" id="ws-phone" required placeholder="e.g. 017XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-navy-900/80 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Product Category</label>
+                                <select id="ws-category" onchange="updateEstimatedQuote()" class="w-full px-4 py-3 rounded-xl bg-navy-900/80 border border-white/20 text-white text-sm focus:outline-none focus:border-amber-400">
+                                    <option value="Mixed Eyeglasses & Frames" data-rate="320">Mixed Eyeglasses & Frames (~৳320/pc)</option>
+                                    <option value="Polarized & Fashion Sunglasses" data-rate="380">Polarized & Fashion Sunglasses (~৳380/pc)</option>
+                                    <option value="Classic & Leather Strap Watches" data-rate="550">Classic & Leather Strap Watches (~৳550/pc)</option>
+                                    <option value="Luxury Chronograph & Chain Watches" data-rate="1150">Luxury Chronograph & Chain Watches (~৳1,150/pc)</option>
+                                    <option value="Full Combo (Optics + Watches)" data-rate="480">Full Combo (Optics + Watches ~৳480/pc)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Estimated Quantity (Pcs)</label>
+                                <input type="number" id="ws-qty" min="12" value="24" oninput="updateEstimatedQuote()" class="w-full px-4 py-3 rounded-xl bg-navy-900/80 border border-white/20 text-white text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                        </div>
+
+                        <!-- Live Estimate Box -->
+                        <div class="p-4 rounded-2xl bg-navy-950/70 border border-amber-400/30 flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <span class="text-xs text-slate-400 block">Estimated Wholesale Lot Value</span>
+                                <span id="ws-estimate-total" class="text-xl sm:text-2xl font-extrabold text-amber-400">৳ 7,680</span>
+                            </div>
+                            <span id="ws-discount-tag" class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">
+                                Standard Bulk Rate Applied
+                            </span>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">District / Delivery Note</label>
+                            <input type="text" id="ws-note" placeholder="Your district or specific model requirements..." class="w-full px-4 py-3 rounded-xl bg-navy-900/80 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amber-400">
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-navy-950 font-extrabold text-sm sm:text-base shadow-lg flex items-center justify-center gap-2 transition">
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                            <span>Send Wholesale Inquiry via WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Location, Address & Contact Section -->
+    <section id="location" class="py-16 sm:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block px-3 py-1 rounded-full bg-purple-100 text-purple-800 font-bold text-xs uppercase tracking-wider mb-3">
+                    Visit Our Showroom & Trading Office
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-950">
+                    Find Ariyan Optic & Watch in Dhaka
+                </h2>
+                <p class="text-slate-600 mt-2">
+                    Drop by for instant eye-frame styling, watch servicing, or direct wholesale stock pickup.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Business Details Card -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-slate-200/80 flex flex-col justify-between space-y-6">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-navy-950">Ariyan Optic & Watch</h3>
+                            <p class="text-sm font-semibold text-indigo-600 mt-0.5">Retail & Wholesale Trading</p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Full Address -->
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Business Address</h4>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5 leading-relaxed">
+                                        KA-1/1, NORDA, NORTH BARIDHARA, GULSHAN-2, DHAKA; Gulshan PS; Dhaka-1212
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Phone & WhatsApp -->
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Phone & WhatsApp</h4>
+                                    <a href="tel:01406653144" class="text-base font-extrabold text-navy-950 hover:text-indigo-600 transition block mt-0.5">
+                                        01406653144
+                                    </a>
+                                    <span class="text-xs text-slate-500">Available for Retail Orders & Wholesale Calls</span>
+                                </div>
+                            </div>
+
+                            <!-- Business Hours -->
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Trading Hours</h4>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5">Saturday – Thursday: 10:00 AM – 9:30 PM</p>
+                                    <p class="text-xs text-slate-500">Friday: 3:00 PM – 9:30 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="pt-4 border-t border-slate-100 grid grid-cols-2 gap-3">
+                        <a href="tel:01406653144" class="py-3 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm text-center flex items-center justify-center gap-2 transition shadow">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                            <span>Call Store</span>
+                        </a>
+                        <a href="https://wa.me/8801406653144?text=Hello%20Ariyan%20Optic%20%26%20Watch!%20I%20would%20like%20to%20inquire%20about%20your%20products." target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm text-center flex items-center justify-center gap-2 transition shadow">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Google Map Embed -->
+                <div class="lg:col-span-7 bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200/80 min-h-[360px] flex flex-col">
+                    <iframe 
+                        title="Ariyan Optic & Watch Location Map - Norda, North Baridhara, Gulshan-2, Dhaka"
+                        src="https://maps.google.com/maps?q=Norda,%20North%20Baridhara,%20Gulshan-2,%20Dhaka%201212&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        class="w-full h-full min-h-[360px] border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-300 pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-navy-950">
+                            <i data-lucide="glasses" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <span class="block text-lg font-extrabold text-white">Ariyan Optic & Watch</span>
+                            <span class="block text-xs text-amber-400 font-semibold">Retail & Wholesale Trading</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Your trusted partner in Dhaka for stylish prescription eyewear, UV-400 sunglasses, and authentic watches at unbeatable retail and wholesale rates.
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Navigation -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-amber-400 transition">Home</a></li>
+                        <li><a href="#catalog" class="hover:text-amber-400 transition">Retail & Wholesale Catalog</a></li>
+                        <li><a href="#advantages" class="hover:text-amber-400 transition">Optical & Watch Services</a></li>
+                        <li><a href="#wholesale-quote" class="hover:text-amber-400 transition">Wholesale Bulk Inquiry</a></li>
+                        <li><a href="#location" class="hover:text-amber-400 transition">Store Location & Map</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact & Payment Methods -->
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Contact & Payments</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        <strong class="text-slate-200">Address:</strong> KA-1/1, NORDA, NORTH BARIDHARA, GULSHAN-2, DHAKA; Gulshan PS; Dhaka-1212
+                    </p>
+                    <p class="text-sm font-bold text-amber-400">
+                        Phone: <a href="tel:01406653144" class="hover:underline">01406653144</a>
+                    </p>
+                    <div>
+                        <span class="block text-xs text-slate-400 mb-2">Accepted Payment Methods:</span>
+                        <div class="flex flex-wrap gap-2 text-xs font-bold">
+                            <span class="px-2.5 py-1 rounded-lg bg-pink-600/20 text-pink-300 border border-pink-500/30">bKash</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-orange-600/20 text-orange-300 border border-orange-500/30">Nagad</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-600/20 text-emerald-300 border border-emerald-500/30">Cash on Pickup</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-indigo-600/20 text-indigo-300 border border-indigo-500/30">Bank Transfer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> Ariyan Optic & Watch. All Rights Reserved.</p>
+                <p>Norda, North Baridhara, Gulshan-2, Dhaka-1212</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick WhatsApp Button (Bottom Right) -->
+    <a href="https://wa.me/8801406653144" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl shadow-emerald-600/30 flex items-center justify-center transition transform hover:scale-110">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <!-- Slide-Over Interactive Order / Inquiry Cart Drawer -->
+    <div id="cart-drawer-backdrop" onclick="toggleCartDrawer()" class="fixed inset-0 bg-navy-950/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="p-5 bg-gradient-to-r from-navy-950 to-indigo-950 text-white flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i data-lucide="shopping-bag" class="w-5 h-5 text-amber-400"></i>
+                <div>
+                    <h3 class="font-extrabold text-base">Your Order / Inquiry List</h3>
+                    <p id="drawer-mode-label" class="text-xs text-amber-300">Pricing Mode: Retail</p>
+                </div>
+            </div>
+            <button onclick="toggleCartDrawer()" aria-label="Close Drawer" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- Dynamic items rendered here -->
+        </div>
+
+        <!-- Drawer Checkout / WhatsApp Order Footer -->
+        <div class="p-5 bg-slate-50 border-t border-slate-200 space-y-3">
+            <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-slate-600">Estimated Total:</span>
+                <span id="cart-total-amount" class="text-xl font-extrabold text-navy-950">৳ 0</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+                <input type="text" id="cust-name" placeholder="Your Name" class="px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:border-indigo-500">
+                <input type="tel" id="cust-phone" placeholder="Phone Number" class="px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:border-indigo-500">
+            </div>
+
+            <button onclick="sendCartToWhatsApp()" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-extrabold text-sm shadow-lg flex items-center justify-center gap-2 transition">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Place Order via WhatsApp (01406653144)</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Custom Toast Notification Box (Replaces alert()) -->
+    <div id="toast-box" class="fixed bottom-24 right-5 z-50 max-w-xs bg-navy-950 text-white px-4 py-3 rounded-2xl shadow-xl border border-amber-400/40 text-xs font-semibold flex items-center gap-2.5 transform translate-y-10 opacity-0 pointer-events-none transition-all duration-300">
+        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+        <span id="toast-message">Added to your order list!</span>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Product Database with Realistic Retail & Wholesale Pricing (BDT)
+        const products = [
+            {
+                id: 1,
+                name: "AeroLite TR90 Blue-Cut Frame",
+                category: "eyeglasses",
+                badge: "Best Seller",
+                badgeColor: "bg-indigo-600",
+                specs: "Ultra-lightweight flexible TR90, Anti-Blue Ray ready",
+                retailPrice: 1250,
+                wholesalePrice: 480,
+                accent: "from-indigo-500 to-blue-600",
+                iconType: "glasses"
+            },
+            {
+                id: 2,
+                name: "Royal Titanium Rimless Optical",
+                category: "eyeglasses",
+                badge: "Executive",
+                badgeColor: "bg-amber-500 text-navy-950",
+                specs: "Pure titanium bridge, gold-plated temples, featherweight",
+                retailPrice: 2400,
+                wholesalePrice: 950,
+                accent: "from-amber-500 to-orange-600",
+                iconType: "glasses"
+            },
+            {
+                id: 3,
+                name: "Aviator Polarized UV-400 Pro",
+                category: "sunglasses",
+                badge: "UV-400",
+                badgeColor: "bg-emerald-600",
+                specs: "HD Polarized lens, anti-glare driving & outdoor protection",
+                retailPrice: 1450,
+                wholesalePrice: 520,
+                accent: "from-emerald-500 to-teal-600",
+                iconType: "sunglasses"
+            },
+            {
+                id: 4,
+                name: "Wayfarer Matte Noir Edition",
+                category: "sunglasses",
+                badge: "Trending",
+                badgeColor: "bg-purple-600",
+                specs: "Scratch-resistant tinted polycarbonate, unisex classic fit",
+                retailPrice: 1100,
+                wholesalePrice: 410,
+                accent: "from-purple-500 to-pink-600",
+                iconType: "sunglasses"
+            },
+            {
+                id: 5,
+                name: "Geneva Gold Chronograph Steel",
+                category: "luxury-watches",
+                badge: "Luxury",
+                badgeColor: "bg-amber-500 text-navy-950",
+                specs: "316L Stainless steel, Japanese quartz movement, 3ATM water resistant",
+                retailPrice: 3850,
+                wholesalePrice: 1650,
+                accent: "from-amber-400 to-yellow-600",
+                iconType: "watch"
+            },
+            {
+                id: 6,
+                name: "Milano Classic Genuine Leather",
+                category: "luxury-watches",
+                badge: "Classic",
+                badgeColor: "bg-navy-900",
+                specs: "Minimalist Roman dial, stitched brown leather strap, date display",
+                retailPrice: 2200,
+                wholesalePrice: 890,
+                accent: "from-slate-700 to-navy-900",
+                iconType: "watch"
+            },
+            {
+                id: 7,
+                name: "PulseFit AMOLED Smart Watch",
+                category: "smart-watches",
+                badge: "Smart Tech",
+                badgeColor: "bg-sky-600",
+                specs: "1.96\" HD Display, Bluetooth calling, heart-rate & 7-day battery",
+                retailPrice: 2950,
+                wholesalePrice: 1380,
+                accent: "from-sky-500 to-indigo-600",
+                iconType: "smartwatch"
+            },
+            {
+                id: 8,
+                name: "G-Shock Style Dual Sport Watch",
+                category: "smart-watches",
+                badge: "Shockproof",
+                badgeColor: "bg-rose-600",
+                specs: "Analog-Digital display, LED backlight, stopwatch & water resistance",
+                retailPrice: 1650,
+                wholesalePrice: 680,
+                accent: "from-rose-500 to-red-600",
+                iconType: "smartwatch"
+            }
+        ];
+
+        // Application State
+        let currentPricingMode = 'retail'; // 'retail' or 'wholesale'
+        let currentCategory = 'all';
+        let cart = [];
+
+        // Custom SVG artwork generator for product cards
+        function getProductSVG(type) {
+            if (type === 'glasses') {
+                return `
+                <svg viewBox="0 0 200 90" class="w-36 h-20 drop-shadow" fill="none">
+                    <rect x="20" y="22" width="62" height="42" rx="12" stroke="white" stroke-width="4" fill="rgba(255,255,255,0.18)"/>
+                    <rect x="118" y="22" width="62" height="42" rx="12" stroke="white" stroke-width="4" fill="rgba(255,255,255,0.18)"/>
+                    <path d="M82 38 Q100 30 118 38" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M8 35 L20 38" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M180 38 L192 35" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>`;
+            } else if (type === 'sunglasses') {
+                return `
+                <svg viewBox="0 0 200 90" class="w-36 h-20 drop-shadow" fill="none">
+                    <path d="M22 24 H84 L78 62 C76 68 68 70 60 70 H36 C28 70 22 65 22 56 Z" fill="rgba(15,23,42,0.75)" stroke="white" stroke-width="4"/>
+                    <path d="M116 24 H178 V56 C178 65 172 70 164 70 H140 C132 70 124 68 122 62 Z" fill="rgba(15,23,42,0.75)" stroke="white" stroke-width="4"/>
+                    <path d="M84 30 H116" stroke="white" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M34 34 L48 58" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M128 34 L142 58" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-linecap="round"/>
+                </svg>`;
+            } else if (type === 'watch') {
+                return `
+                <svg viewBox="0 0 120 110" class="w-28 h-24 drop-shadow" fill="none">
+                    <rect x="46" y="6" width="28" height="98" rx="6" fill="rgba(15,23,42,0.55)" stroke="white" stroke-width="2.5"/>
+                    <circle cx="60" cy="55" r="28" fill="#0F172A" stroke="white" stroke-width="4"/>
+                    <path d="M60 55 L60 39" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M60 55 L72 60" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="60" cy="55" r="3" fill="#FBBF24"/>
+                </svg>`;
+            } else {
+                return `
+                <svg viewBox="0 0 120 110" class="w-28 h-24 drop-shadow" fill="none">
+                    <rect x="46" y="6" width="28" height="98" rx="6" fill="rgba(15,23,42,0.55)" stroke="white" stroke-width="2.5"/>
+                    <rect x="34" y="27" width="52" height="56" rx="14" fill="#0F172A" stroke="white" stroke-width="4"/>
+                    <text x="60" y="53" text-anchor="middle" fill="#34D399" font-size="12" font-weight="bold" font-family="sans-serif">10:09</text>
+                    <rect x="44" y="62" width="32" height="4" rx="2" fill="#38BDF8"/>
+                </svg>`;
+            }
+        }
+
+        // Render Product Cards
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            const filtered = currentCategory === 'all'
+                ? products
+                : products.filter(p => p.category === currentCategory);
+
+            grid.innerHTML = filtered.map(product => {
+                const activePrice = currentPricingMode === 'retail' ? product.retailPrice : product.wholesalePrice;
+                const unitLabel = currentPricingMode === 'retail' ? '/ pc (Retail)' : '/ pc (Min 12 pcs)';
+
+                return `
+                <div class="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <!-- Colorful Visual Header -->
+                        <div class="relative h-44 bg-gradient-to-br ${product.accent} p-5 flex items-center justify-center overflow-hidden">
+                            <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-full text-[11px] font-extrabold text-white ${product.badgeColor} shadow">
+                                ${product.badge}
+                            </span>
+                            <div class="transform group-hover:scale-110 transition-transform duration-300">
+                                ${getProductSVG(product.iconType)}
+                            </div>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-5">
+                            <h3 class="text-base font-extrabold text-navy-950 group-hover:text-indigo-600 transition">
+                                ${product.name}
+                            </h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                                ${product.specs}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Price & Add Button -->
+                    <div class="px-5 pb-5 pt-2 border-t border-slate-100">
+                        <div class="flex items-baseline justify-between mb-3">
+                            <div>
+                                <span class="text-xl font-extrabold ${currentPricingMode === 'retail' ? 'text-navy-950' : 'text-emerald-700'}">
+                                    ৳ ${activePrice.toLocaleString()}
+                                </span>
+                                <span class="text-[11px] font-semibold text-slate-500 block">
+                                    ${unitLabel}
+                                </span>
+                            </div>
+                            ${currentPricingMode === 'wholesale' ? `<span class="text-[11px] line-through text-slate-400">৳${product.retailPrice}</span>` : ''}
+                        </div>
+
+                        <button onclick="addToCart(${product.id})" class="w-full py-2.5 px-4 rounded-xl bg-navy-950 hover:bg-indigo-600 text-white font-bold text-xs flex items-center justify-center gap-2 transition shadow-sm">
+                            <i data-lucide="plus-circle" class="w-4 h-4 text-amber-400"></i>
+                            <span>Add to Order List</span>
+                        </button>
+                    </div>
+                </div>
+                `;
+            }).join('');
+
+            lucide.createIcons();
+        }
+
+        // Toggle Retail vs Wholesale Mode
+        function setPricingMode(mode) {
+            currentPricingMode = mode;
+            const btnRetail = document.getElementById('btn-retail-mode');
+            const btnWholesale = document.getElementById('btn-wholesale-mode');
+            const banner = document.getElementById('wholesale-banner');
+            const drawerLabel = document.getElementById('drawer-mode-label');
+
+            if (mode === 'retail') {
+                btnRetail.className = "px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow";
+                btnWholesale.className = "px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-2 text-slate-600 hover:text-navy-950";
+                banner.classList.add('hidden');
+                drawerLabel.textContent = "Pricing Mode: Retail (Single Piece)";
+            } else {
+                btnWholesale.className = "px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow";
+                btnRetail.className = "px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition flex items-center gap-2 text-slate-600 hover:text-navy-950";
+                banner.classList.remove('hidden');
+                drawerLabel.textContent = "Pricing Mode: Wholesale (Min 12 pcs/item)";
+            }
+
+            // Update quantities in cart to match minimum MOQ if switched to wholesale
+            cart = cart.map(item => {
+                if (mode === 'wholesale' && item.qty < 12) {
+                    return { ...item, qty: 12 };
+                }
+                return item;
+            });
+
+            renderProducts();
+            renderCart();
+        }
+
+        // Category Filter Handler
+        function filterCategory(category) {
+            currentCategory = category;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-navy-950 text-white shadow transition";
+                } else {
+                    btn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-indigo-400 transition";
+                }
+            });
+            renderProducts();
+        }
+
+        // Cart Management
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const defaultQty = currentPricingMode === 'wholesale' ? 12 : 1;
+            const existing = cart.find(item => item.id === productId);
+
+            if (existing) {
+                existing.qty += (currentPricingMode === 'wholesale' ? 6 : 1);
+            } else {
+                cart.push({ ...product, qty: defaultQty });
+            }
+
+            renderCart();
+            showToast(`Added "${product.name}" to your order list!`);
+        }
+
+        function updateCartQty(productId, delta) {
+            const idx = cart.findIndex(item => item.id === productId);
+            if (idx === -1) return;
+
+            const minQty = currentPricingMode === 'wholesale' ? 12 : 1;
+            const newQty = cart[idx].qty + delta;
+
+            if (newQty < minQty) {
+                cart.splice(idx, 1);
+            } else {
+                cart[idx].qty = newQty;
+            }
+            renderCart();
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const badge = document.getElementById('cart-badge');
+            const totalEl = document.getElementById('cart-total-amount');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = totalItems;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 px-4">
+                        <div class="w-16 h-16 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+                            <i data-lucide="shopping-bag" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-bold text-slate-700">Your order list is empty</h4>
+                        <p class="text-xs text-slate-500 mt-1">Select eyeglasses, sunglasses, or watches from the catalog to build a retail or wholesale order.</p>
+                    </div>
+                `;
+                totalEl.textContent = "৳ 0";
+                lucide.createIcons();
+                return;
+            }
+
+            let grandTotal = 0;
+            container.innerHTML = cart.map(item => {
+                const unitPrice = currentPricingMode === 'retail' ? item.retailPrice : item.wholesalePrice;
+                const lineTotal = unitPrice * item.qty;
+                grandTotal += lineTotal;
+
+                return `
+                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-3">
+                    <div class="min-w-0 flex-1">
+                        <h4 class="text-sm font-bold text-navy-950 truncate">${item.name}</h4>
+                        <p class="text-xs text-slate-500">৳${unitPrice.toLocaleString()} × ${item.qty} pcs</p>
+                        <p class="text-xs font-extrabold text-indigo-700 mt-0.5">Subtotal: ৳${lineTotal.toLocaleString()}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 bg-white border border-slate-200 rounded-xl p-1">
+                        <button onclick="updateCartQty(${item.id}, -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-lg hover:bg-slate-100 flex items-center justify-center font-bold text-slate-700">-</button>
+                        <span class="w-7 text-center text-xs font-extrabold">${item.qty}</span>
+                        <button onclick="updateCartQty(${item.id}, 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-lg hover:bg-slate-100 flex items-center justify-center font-bold text-slate-700">+</button>
+                    </div>
+                </div>
+                `;
+            }).join('');
+
+            totalEl.textContent = `৳ ${grandTotal.toLocaleString()}`;
+            lucide.createIcons();
+        }
+
+        // Send Order List directly to WhatsApp (01406653144)
+        function sendCartToWhatsApp() {
+            if (cart.length === 0) {
+                showToast("Please add at least 1 product to your list first.");
+                return;
+            }
+
+            const custName = document.getElementById('cust-name').value.trim() || "Valued Customer";
+            const custPhone = document.getElementById('cust-phone').value.trim() || "Not provided";
+            const modeText = currentPricingMode.toUpperCase();
+
+            let grandTotal = 0;
+            const itemLines = cart.map((item, idx) => {
+                const rate = currentPricingMode === 'retail' ? item.retailPrice : item.wholesalePrice;
+                const sub = rate * item.qty;
+                grandTotal += sub;
+                return `${idx + 1}. ${item.name} - ${item.qty} pcs @ ৳${rate} = ৳${sub}`;
+            }).join('%0A');
+
+            const message = `*New ${modeText} Order - Ariyan Optic & Watch*%0A` +
+                `----------------------------%0A` +
+                `*Customer:* ${encodeURIComponent(custName)}%0A` +
+                `*Phone:* ${encodeURIComponent(custPhone)}%0A` +
+                `*Order Type:* ${modeText}%0A%0A` +
+                `*Items:*%0A${itemLines}%0A%0A` +
+                `*Estimated Total:* ৳${grandTotal.toLocaleString()}%0A` +
+                `Please confirm availability.`;
+
+            window.open(`https://wa.me/8801406653144?text=${message}`, '_blank', 'noopener,noreferrer');
+        }
+
+        // Wholesale Calculator Live Estimator
+        function updateEstimatedQuote() {
+            const select = document.getElementById('ws-category');
+            const rate = Number(select.options[select.selectedIndex].dataset.rate || 350);
+            const qty = Math.max(12, Number(document.getElementById('ws-qty').value || 12));
+
+            let discount = 0;
+            let tagText = "Standard Bulk Rate Applied";
+
+            if (qty >= 100) {
+                discount = 0.15;
+                tagText = "15% Mega Dealer Discount Applied!";
+            } else if (qty >= 50) {
+                discount = 0.08;
+                tagText = "8% Volume Discount Applied!";
+            }
+
+            const total = Math.round(rate * qty * (1 - discount));
+            document.getElementById('ws-estimate-total').textContent = `৳ ${total.toLocaleString()}`;
+            document.getElementById('ws-discount-tag').textContent = tagText;
+        }
+
+        // Wholesale Inquiry Form Submit via WhatsApp
+        function handleWholesaleSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('ws-name').value.trim();
+            const phone = document.getElementById('ws-phone').value.trim();
+            const category = document.getElementById('ws-category').value;
+            const qty = document.getElementById('ws-qty').value;
+            const estimate = document.getElementById('ws-estimate-total').textContent;
+            const note = document.getElementById('ws-note').value.trim() || "None";
+
+            const text = `*Wholesale Partnership Inquiry - Ariyan Optic & Watch*%0A` +
+                `----------------------------%0A` +
+                `*Name/Shop:* ${encodeURIComponent(name)}%0A` +
+                `*Phone:* ${encodeURIComponent(phone)}%0A` +
+                `*Category:* ${encodeURIComponent(category)}%0A` +
+                `*Quantity:* ${qty} pcs%0A` +
+                `*Est. Quote:* ${encodeURIComponent(estimate)}%0A` +
+                `*Note:* ${encodeURIComponent(note)}`;
+
+            showToast("Opening WhatsApp to send your wholesale inquiry...");
+            window.open(`https://wa.me/8801406653144?text=${text}`, '_blank', 'noopener,noreferrer');
+        }
+
+        // UI Helpers: Drawer, Mobile Menu, Toast
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+            const isClosed = drawer.classList.contains('translate-x-full');
+
+            if (isClosed) {
+                drawer.classList.remove('translate-x-full');
+                backdrop.classList.remove('hidden');
+            } else {
+                drawer.classList.add('translate-x-full');
+                backdrop.classList.add('hidden');
+            }
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('translate-y-10', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0');
+            }, 3000);
+        }
+
+        // Initialize on Page Load
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            renderProducts();
+            renderCart();
+            updateEstimatedQuote();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
